@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caroba · Café de altura del Huila</title>
+<meta name="description" content="Café de especialidad de la Finca La Holanda, Gigante (Huila), a 1.650 m s. n. m. Clásica, Lavado, Honey y Geisha, molido o en grano. Pide por WhatsApp.">
+<meta name="theme-color" content="#140D08">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Caroba · Café de altura del Huila">
+<meta property="og:description" content="Directo de la Finca La Holanda a tu taza. Pide por WhatsApp.">
+<meta property="og:image" content="https://carobacali.github.io/img/og.jpg">
+<meta property="og:url" content="https://carobacali.github.io/">
+<link rel="icon" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#140D08;color:#F5ECDD;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:#E3B341}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.serif{font-family:Fraunces,Georgia,serif}
+.eyebrow{color:#E3B341;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;transition:filter .2s}
+.btn:hover{filter:brightness(1.08)}
+.gold{background:#E3B341;color:#1A110A}
+.green{background:#25D366;color:#0B2A16}
+.ghost{border:1.5px solid #5C4632;color:#F5ECDD}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+header img{height:52px;width:auto}
+header nav{display:flex;align-items:center;gap:24px;font-size:15px;font-weight:500}
+header nav a.l{color:#F5ECDD;text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding-top:32px;padding-bottom:72px}
+.hero .txt{flex:999 1 440px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{margin:0;font-weight:700;font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:-.01em}
+.hero p{margin:0;font-size:18px;line-height:1.6;color:#D8CBB6;max-width:540px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.checks{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:#B9A88F}
+.hero .pic{flex:1 1 340px;min-width:0;position:relative}
+.hero .pic::before{content:"";position:absolute;inset:8% -4% -4% 8%;background:#3A2415;border-radius:28px}
+.hero .pic img{position:relative;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px}
+.origen{background:#E3B341;color:#1A110A}
+.origen .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;padding-top:34px;padding-bottom:34px}
+.origen small{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.origen b{font-family:Fraunces,Georgia,serif;font-size:24px}
+section.cafes{padding-top:80px;padding-bottom:64px}
+.head{display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:36px}
+h2{margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(30px,4vw,48px);line-height:1.1}
+.head p{margin:0;font-size:17px;line-height:1.6;color:#D8CBB6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#21160E;border:1px solid #3A2A1D;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.ph{overflow:hidden;aspect-ratio:4/5;background:#2B1D12}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .ph img{transform:scale(1.04)}
+.cb{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.cb h3{margin:0;font-family:Fraunces,Georgia,serif;font-size:28px}
+.cb p{margin:0;font-size:15px;line-height:1.55;color:#CBBBA3;flex:1}
+.prs{display:flex;flex-direction:column;gap:6px;padding:12px 0;border-top:1px solid #3A2A1D;font-size:15px}
+.pr{display:flex;justify-content:space-between} .pr span{color:#B9A88F}
+.cb .btn{border-radius:12px;font-size:15px}
+.pasos{background:#F5ECDD;color:#1A110A}
+.pasos .wrap{padding-top:80px;padding-bottom:80px}
+.pasos .grid{margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.pasos .n{font-family:Fraunces,Georgia,serif;font-size:46px;font-weight:700;color:#A67C12}
+.pasos h3{margin:6px 0;font-size:20px} .pasos p{margin:0;font-size:16px;line-height:1.55;color:#5A4A3A}
+.final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:88px;padding-bottom:88px}
+.final img{height:100px;width:auto}
+.final p{margin:0;font-size:18px;color:#D8CBB6}
+footer{border-top:1px solid #2E2117;color:#9C8B74;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:26px;padding-bottom:90px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:10;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+@media (max-width:720px){header nav a.l{display:none} .hero{gap:32px;padding-top:8px} header img{height:44px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="img/logo.webp" alt="Caroba" width="400" height="276">
+  <nav>
+    <a class="l" href="#cafes">Nuestros cafés</a>
+    <a class="l" href="#origen">Origen</a>
+    <a class="l" href="#pedir">Cómo pedir</a>
+    <a class="btn green" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20hacer%20un%20pedido%20de%20caf%C3%A9%20%E2%98%95" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Pedir</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <div class="txt">
+    <span class="eyebrow">Café de especialidad · Gigante, Huila</span>
+    <h1 class="serif">Café de altura, directo de la finca a tu taza.</h1>
+    <p>Cultivado a 1.650 metros en la Finca La Holanda, vereda La Umbría. Cuatro perfiles, molido o en grano, con entrega a domicilio en Cali.</p>
+    <div class="ctas">
+      <a class="btn gold" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20hacer%20un%20pedido%20de%20caf%C3%A9%20%E2%98%95" target="_blank" rel="noopener">Quiero mi café</a>
+      <a class="btn ghost" href="#cafes">Ver los 4 cafés</a>
+    </div>
+    <div class="checks"><span>✓ Pago por Nequi</span><span>✓ Molido o en grano</span><span>✓ Bolsa grande o media</span></div>
+  </div>
+  <div class="pic"><img src="img/hero.webp" alt="Bolsas de café Caroba Clásico sobre grano verde" width="900" height="864"></div>
+</section>
+
+<section id="origen" class="origen"><div class="wrap">
+  <div><small>Finca</small><b>La Holanda</b></div>
+  <div><small>Origen</small><b>Gigante, Huila</b></div>
+  <div><small>Altura</small><b>1.650 m s. n. m.</b></div>
+  <div><small>Tostión</small><b>Media</b></div>
+</div></section>
+
+<section id="cafes" class="wrap cafes">
+  <div class="head">
+    <span class="eyebrow">Nuestros cafés</span>
+    <h2>Cuatro formas de conocer el Huila</h2>
+    <p>Elige el perfil, la presentación y si lo quieres molido o en grano. Te confirmamos disponibilidad por WhatsApp.</p>
+  </div>
+  <div class="grid">
+      <article class="card">
+        <div class="ph"><img src="img/clasica.webp" alt="Café Caroba Clásico, bolsa negra" loading="lazy" width="720" height="900"></div>
+        <div class="cb">
+          <span class="tag" style="color:#E3B341">El de todos los días</span>
+          <h3>Clásica</h3>
+          <p>Nuestro café de diario: balanceado, tostión media y rendidor para la greca, la prensa o el filtro.</p>
+          <div class="prs"><div class="pr"><span>Libra · 500 g</span><b>$37.000</b></div></div>
+          <a class="btn gold" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20pedir%20caf%C3%A9%20Cl%C3%A1sica.%20%C2%BFLibra%20o%20media%2C%20molido%20o%20en%20grano%3F%20Les%20cuento%3A" target="_blank" rel="noopener">Pedir Clásica</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="img/lavado.webp" alt="Café Caroba Lavado, bolsa azul" loading="lazy" width="720" height="900"></div>
+        <div class="cb">
+          <span class="tag" style="color:#7FC6E0">Proceso lavado</span>
+          <h3>Lavado</h3>
+          <p>Variedad Colombia F8 en proceso lavado: una taza limpia y brillante, para quien quiere subir de nivel.</p>
+          <div class="prs"><div class="pr"><span>Libra · 500 g</span><b>$50.000</b></div><div class="pr"><span>Media · 250 g</span><b>$31.000</b></div></div>
+          <a class="btn gold" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20pedir%20caf%C3%A9%20Lavado.%20%C2%BFLibra%20o%20media%2C%20molido%20o%20en%20grano%3F%20Les%20cuento%3A" target="_blank" rel="noopener">Pedir Lavado</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="img/honey.webp" alt="Café Caroba Honey, bolsas rojas" loading="lazy" width="720" height="900"></div>
+        <div class="cb">
+          <span class="tag" style="color:#F08A7A">Proceso honey</span>
+          <h3>Honey</h3>
+          <p>Se seca con parte del mucílago del grano, lo que le da una taza más dulce y con más cuerpo.</p>
+          <div class="prs"><div class="pr"><span>Libra · 500 g</span><b>$70.000</b></div><div class="pr"><span>Media · 250 g</span><b>$36.000</b></div></div>
+          <a class="btn gold" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20pedir%20caf%C3%A9%20Honey.%20%C2%BFLibra%20o%20media%2C%20molido%20o%20en%20grano%3F%20Les%20cuento%3A" target="_blank" rel="noopener">Pedir Honey</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="img/geisha.webp" alt="Café Caroba Geisha, bolsas blancas" loading="lazy" width="720" height="900"></div>
+        <div class="cb">
+          <span class="tag" style="color:#E9E2D4">Edición especial</span>
+          <h3>Geisha</h3>
+          <p>La variedad más buscada del mundo del café de especialidad, en lotes pequeños. Para regalar o darse un gusto.</p>
+          <div class="prs"><div class="pr"><span>Bolsa · 450 g</span><b>$60.000</b></div><div class="pr"><span>Media · 250 g</span><b>$33.000</b></div></div>
+          <a class="btn gold" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20pedir%20caf%C3%A9%20Geisha.%20%C2%BFLibra%20o%20media%2C%20molido%20o%20en%20grano%3F%20Les%20cuento%3A" target="_blank" rel="noopener">Pedir Geisha</a>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section id="pedir" class="pasos"><div class="wrap">
+  <h2>Pedir es así de fácil</h2>
+  <div class="grid">
+    <div><span class="n">1</span><h3>Elige tu café</h3><p>Perfil, bolsa grande o media, y molido o en grano.</p></div>
+    <div><span class="n">2</span><h3>Escríbenos por WhatsApp</h3><p>El mensaje ya va escrito. Te confirmamos el total con el domicilio.</p></div>
+    <div><span class="n">3</span><h3>Paga y recibe</h3><p>Pagas por Nequi y te llega a la puerta con tu ticket de pedido.</p></div>
+  </div>
+</div></section>
+
+<section class="wrap final">
+  <img src="img/logo.webp" alt="" width="400" height="276">
+  <h2>Tu próxima bolsa de café ya está tostada.</h2>
+  <p>Escríbenos y la tienes en casa.</p>
+  <a class="btn green" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20hacer%20un%20pedido%20de%20caf%C3%A9%20%E2%98%95" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Pedir por WhatsApp</a>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Caroba · Café de altura del Huila</span>
+  <span>WhatsApp 302 374 5490</span>
+</div></footer>
+
+<a class="btn green fab" href="https://wa.me/573023745490?text=Hola%20Caroba%2C%20quiero%20hacer%20un%20pedido%20de%20caf%C3%A9%20%E2%98%95" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+</body>
+</html>
